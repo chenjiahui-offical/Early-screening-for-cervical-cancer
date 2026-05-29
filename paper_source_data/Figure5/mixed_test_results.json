@@ -1,0 +1,34 @@
+{
+    "test_accuracy": 89.36170212765957,
+    "macro_avg": {
+        "precision": 0.9107142857142857,
+        "recall": 0.8958333333333333,
+        "f1_score": 0.8928408572731419
+    },
+    "weighted_avg": {
+        "precision": 0.9126139817629179,
+        "recall": 0.8936170212765957,
+        "f1_score": 0.8926468162722784
+    },
+    "per_class_accuracy": {
+        "CC": 100.0,
+        "NCC": 79.16666666666667
+    },
+    "auc_scores": {
+        "overall": 0.9673913043478262
+    },
+    "confusion_matrix": [
+        [
+            23,
+            0
+        ],
+        [
+            5,
+            19
+        ]
+    ],
+    "class_names": [
+        "CC",
+        "NCC"
+    ]
+}

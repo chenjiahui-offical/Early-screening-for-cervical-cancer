@@ -1,0 +1,25 @@
+﻿pdc_study_id,study,cancer_type,quant_file,uniprot,gene,n_nat,n_tumor,mean_nat,mean_tumor,median_nat,median_tumor,log2FC_tumor_vs_nat,p_value_mwu,direction,status
+PDC000270,CPTAC PDAC,pancreatic ductal adenocarcinoma,CPTAC3_Pancreatic_Ductal_Adenocarcinoma_Proteome.tmt11.tsv,P02741,CRP,75,141,-0.979558593,-0.330679181,-1.06179495,-0.449168996,0.648879412,4.83E-05,up_in_tumor,ok
+PDC000270,CPTAC PDAC,pancreatic ductal adenocarcinoma,CPTAC3_Pancreatic_Ductal_Adenocarcinoma_Proteome.tmt11.tsv,P05156,CFI,75,141,-0.370663862,0.128338792,-0.471628486,0.095049006,0.499002655,3.27E-11,up_in_tumor,ok
+PDC000270,CPTAC PDAC,pancreatic ductal adenocarcinoma,CPTAC3_Pancreatic_Ductal_Adenocarcinoma_Proteome.tmt11.tsv,P05160,F13B,75,141,-0.138371174,0.117635648,-0.290932998,0.034646653,0.256006822,3.78E-05,up_in_tumor,ok
+PDC000270,CPTAC PDAC,pancreatic ductal adenocarcinoma,CPTAC3_Pancreatic_Ductal_Adenocarcinoma_Proteome.tmt11.tsv,Q96KN2,CNDP1,70,131,-0.045106661,0.045683808,-0.074171174,0.012156576,0.09079047,0.325243993,up_in_tumor,ok
+PDC000270,CPTAC PDAC,pancreatic ductal adenocarcinoma,CPTAC3_Pancreatic_Ductal_Adenocarcinoma_Proteome.tmt11.tsv,O00151,PDLIM1,75,141,-0.198287219,-0.004888909,-0.243217586,-0.003692824,0.19339831,8.28E-09,up_in_tumor,ok
+PDC000270,CPTAC PDAC,pancreatic ductal adenocarcinoma,CPTAC3_Pancreatic_Ductal_Adenocarcinoma_Proteome.tmt11.tsv,P01019,AGT,75,141,-0.267639753,0.051367815,-0.316030729,0.027541746,0.319007568,6.19E-07,up_in_tumor,ok
+PDC000127,CPTAC CCRCC,clear cell renal cell carcinoma,CPTAC3_Clear_Cell_Renal_Cell_Carcinoma_Proteome.tmt10.tsv,P02741,CRP,84,110,-0.997162035,-0.858560418,-1.331342089,-0.969518758,0.138601617,0.503054563,up_in_tumor,ok
+PDC000127,CPTAC CCRCC,clear cell renal cell carcinoma,CPTAC3_Clear_Cell_Renal_Cell_Carcinoma_Proteome.tmt10.tsv,P05156,CFI,84,110,0.042126801,-0.018624268,-0.027512999,-0.038112209,-0.060751069,0.290604615,down_in_tumor,ok
+PDC000127,CPTAC CCRCC,clear cell renal cell carcinoma,CPTAC3_Clear_Cell_Renal_Cell_Carcinoma_Proteome.tmt10.tsv,P05160,F13B,84,110,-0.027586315,0.0049176,-0.062465479,-0.105387949,0.032503915,0.531433356,up_in_tumor,ok
+PDC000127,CPTAC CCRCC,clear cell renal cell carcinoma,CPTAC3_Clear_Cell_Renal_Cell_Carcinoma_Proteome.tmt10.tsv,Q96KN2,CNDP1,84,110,-0.213862237,0.043043517,-0.1458521,-0.007552672,0.256905755,0.026197459,up_in_tumor,ok
+PDC000127,CPTAC CCRCC,clear cell renal cell carcinoma,CPTAC3_Clear_Cell_Renal_Cell_Carcinoma_Proteome.tmt10.tsv,O00151,PDLIM1,84,110,-0.29549119,0.334883569,-0.342497711,0.365392038,0.630374759,6.61E-22,up_in_tumor,ok
+PDC000127,CPTAC CCRCC,clear cell renal cell carcinoma,CPTAC3_Clear_Cell_Renal_Cell_Carcinoma_Proteome.tmt10.tsv,P01019,AGT,84,110,0.005395581,0.006062036,-0.008576067,-0.050385038,0.000666455,0.665547324,up_in_tumor,ok
+PDC000204,CPTAC GBM,glioblastoma,CPTAC3_Glioblastoma_Multiforme_Proteome.tmt11.tsv,P02741,CRP,10,100,-0.128769845,-0.555169586,-0.239628437,-0.666913856,-0.426399741,0.141224346,down_in_tumor,ok
+PDC000204,CPTAC GBM,glioblastoma,CPTAC3_Glioblastoma_Multiforme_Proteome.tmt11.tsv,P05156,CFI,10,100,-1.304682376,0.058237951,-1.3083257,0.066169598,1.362920326,4.71E-07,up_in_tumor,ok
+PDC000204,CPTAC GBM,glioblastoma,CPTAC3_Glioblastoma_Multiforme_Proteome.tmt11.tsv,P05160,F13B,10,100,-1.191968619,0.111945016,-1.124174196,0.070415301,1.303913635,2.18E-07,up_in_tumor,ok
+PDC000204,CPTAC GBM,glioblastoma,CPTAC3_Glioblastoma_Multiforme_Proteome.tmt11.tsv,Q96KN2,CNDP1,10,100,0.873909694,-0.219237358,0.789794932,-0.360601433,-1.093147052,9.45E-05,down_in_tumor,ok
+PDC000204,CPTAC GBM,glioblastoma,CPTAC3_Glioblastoma_Multiforme_Proteome.tmt11.tsv,O00151,PDLIM1,10,100,-1.235268707,-0.014316858,-1.328299826,0.005730948,1.220951849,4.65E-06,up_in_tumor,ok
+PDC000204,CPTAC GBM,glioblastoma,CPTAC3_Glioblastoma_Multiforme_Proteome.tmt11.tsv,P01019,AGT,10,100,-0.904145232,0.001988453,-0.89663991,-0.098497737,0.906133685,5.13E-06,up_in_tumor,ok
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,

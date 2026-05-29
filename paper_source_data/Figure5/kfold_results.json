@@ -1,0 +1,194 @@
+{
+    "n_folds": 5,
+    "class_names": [
+        "CC",
+        "NCC"
+    ],
+    "num_classes": 2,
+    "primary_metric": "macro_f1",
+    "mean_val_f1_macro": 1.0,
+    "std_val_f1_macro": 0.0,
+    "mean_val_acc": 100.0,
+    "std_val_acc": 0.0,
+    "class_metrics_summary": {
+        "CC": {
+            "mean_precision": 1.0,
+            "std_precision": 0.0,
+            "mean_recall": 1.0,
+            "std_recall": 0.0,
+            "mean_f1": 1.0,
+            "std_f1": 0.0
+        },
+        "NCC": {
+            "mean_precision": 1.0,
+            "std_precision": 0.0,
+            "mean_recall": 1.0,
+            "std_recall": 0.0,
+            "mean_f1": 1.0,
+            "std_f1": 0.0
+        }
+    },
+    "all_folds": [
+        {
+            "fold": 1,
+            "best_epoch": 1,
+            "best_val_f1_macro": 1.0,
+            "best_val_acc": 100.0,
+            "best_val_precision_macro": 1.0,
+            "best_val_recall_macro": 1.0,
+            "per_class": {
+                "CC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 26
+                },
+                "NCC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 14
+                }
+            },
+            "confusion_matrix": [
+                [
+                    26,
+                    0
+                ],
+                [
+                    0,
+                    14
+                ]
+            ]
+        },
+        {
+            "fold": 2,
+            "best_epoch": 2,
+            "best_val_f1_macro": 1.0,
+            "best_val_acc": 100.0,
+            "best_val_precision_macro": 1.0,
+            "best_val_recall_macro": 1.0,
+            "per_class": {
+                "CC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 26
+                },
+                "NCC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 14
+                }
+            },
+            "confusion_matrix": [
+                [
+                    26,
+                    0
+                ],
+                [
+                    0,
+                    14
+                ]
+            ]
+        },
+        {
+            "fold": 3,
+            "best_epoch": 1,
+            "best_val_f1_macro": 1.0,
+            "best_val_acc": 100.0,
+            "best_val_precision_macro": 1.0,
+            "best_val_recall_macro": 1.0,
+            "per_class": {
+                "CC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 25
+                },
+                "NCC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 14
+                }
+            },
+            "confusion_matrix": [
+                [
+                    25,
+                    0
+                ],
+                [
+                    0,
+                    14
+                ]
+            ]
+        },
+        {
+            "fold": 4,
+            "best_epoch": 1,
+            "best_val_f1_macro": 1.0,
+            "best_val_acc": 100.0,
+            "best_val_precision_macro": 1.0,
+            "best_val_recall_macro": 1.0,
+            "per_class": {
+                "CC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 25
+                },
+                "NCC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 14
+                }
+            },
+            "confusion_matrix": [
+                [
+                    25,
+                    0
+                ],
+                [
+                    0,
+                    14
+                ]
+            ]
+        },
+        {
+            "fold": 5,
+            "best_epoch": 5,
+            "best_val_f1_macro": 1.0,
+            "best_val_acc": 100.0,
+            "best_val_precision_macro": 1.0,
+            "best_val_recall_macro": 1.0,
+            "per_class": {
+                "CC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 25
+                },
+                "NCC": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "support": 14
+                }
+            },
+            "confusion_matrix": [
+                [
+                    25,
+                    0
+                ],
+                [
+                    0,
+                    14
+                ]
+            ]
+        }
+    ],
+    "timestamp": "2026-03-18 17:17:19"
+}
